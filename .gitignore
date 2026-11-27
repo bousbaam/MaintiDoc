@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.DS_Store
+data/pdfs/*
+!data/pdfs/.gitkeep
+data/extracted/*
+!data/extracted/.gitkeep
+work/
+models/
+

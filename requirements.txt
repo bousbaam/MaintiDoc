@@ -1,0 +1,17 @@
+# Installation recommandee : pip install -e ".[dev]"
+httpx>=0.27,<1
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-ollama>=0.2,<0.4
+llama-index-core>=0.12,<0.13
+numpy>=1.26,<3
+pillow>=10,<12
+psycopg[binary]>=3.2,<4
+pgvector>=0.3,<0.5
+pydantic>=2.9,<3
+pydantic-settings>=2.5,<3
+pymupdf>=1.24,<2
+sentence-transformers>=3,<4
+streamlit>=1.40,<2
+transformers>=4.46,<5
+
